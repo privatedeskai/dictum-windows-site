@@ -28,7 +28,7 @@
 <section>
 <div class="wrap narrow doc">
 <h1>Privacy policy</h1>
-<p class="muted">Dictum Offline for Windows · version of December 11, 2026</p>
+<p class="muted">Dictum Offline for Windows · version of December 22, 2026</p>
 <p>Developer: independent developer. Questions and requests: <a href="mailto:dictum@privatedeskai.com">dictum@privatedeskai.com</a>.</p>
 
 <h2>1. What the app does</h2>
@@ -38,6 +38,7 @@
 <p>Microphone audio is processed only on your computer and is not sent anywhere. The app passes the recognized text only to the window you dictate into; what that program (for example, a messenger) does with it next is up to that program. The developer receives neither audio nor text.</p>
 <p>To insert text into another app, the app places it on the Windows clipboard and sends the Paste shortcut to the active window. The text is marked so that it stays out of the Windows clipboard history (Win+V), is not synced between your devices through the cloud and is not processed by clipboard monitoring programs. The dictated text stays on the clipboard after pasting, so you can paste it again if pasting failed.</p>
 <p>To choose a capital or small first letter and the right space, the app reads a few characters before and after the cursor in the active field just before pasting. It uses the standard Windows accessibility interface (UI Automation) for this. These characters are used only at that moment: they are not stored, not written to the log and not sent anywhere.</p>
+<p>To recognize your record shortcut, the app receives keyboard and mouse-button events from Windows system-wide. It compares them only with your shortcut: keystrokes are not saved, not written to the log and not sent anywhere.</p>
 
 <h2>3. What is stored on your computer and when it is deleted</h2>
 <p>App settings and dictation history are stored in the app's folder on your computer. By default only text is saved; entries older than 30 days are deleted automatically, the period can be changed, and history can be turned off completely. Audio is written to disk only if both history and "Keep audio" are on; otherwise no audio file is written, and the file of a cancelled or failed dictation is deleted at once. Entries you mark with a star are kept until you delete them. Deleted and cleared text is physically erased from the database file. History can be cleared in the app with one button. The app's log is stored locally and is not transmitted; it holds technical details (event times, errors, names of the programs text was pasted into) but no recognized text. All these files are in the app's data folder in your Windows profile and are accessible only to your user account (and the computer's administrators). When you uninstall the app, Windows removes its folder as well.</p>
